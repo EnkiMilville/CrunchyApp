@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quel anime ce soir ?</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Quel anime ce soir ?</h1>
+    <p class="aide">Tout est facultatif : sans critère, n'importe quel anime du catalogue peut sortir.</p>
+
+    <!-- Critères -->
+    <section class="criteres">
+      <h2>Ambiance</h2>
+      <div id="ambiances" class="puces"></div>
+
+      <h2>Genres <span class="petit">(l'anime doit les avoir tous)</span></h2>
+      <div id="genres" class="puces"></div>
+
+      <div class="ligne">
+        <div>
+          <h2>Format</h2>
+          <div id="formats" class="puces">
+            <button type="button" data-format="" class="choisi">Tous</button>
+            <button type="button" data-format="serie">Série</button>
+            <button type="button" data-format="film">Film</button>
+          </div>
+        </div>
+        <div>
+          <h2>Note minimale : <span id="note-texte">aucune</span></h2>
+          <input id="note" type="range" min="0" max="85" step="5" value="0">
+        </div>
+      </div>
+    </section>
+
+    <div class="action">
+      <button id="tirer" type="button" class="principal">Proposer un anime</button>
+      <span id="compte"></span>
+    </div>
+
+    <!-- Résultat -->
+    <article id="resultat" hidden>
+      <img id="r-affiche" alt="">
+      <div class="infos">
+        <h2 id="r-titre"></h2>
+        <p id="r-details" class="petit"></p>
+        <p id="r-etiquettes"></p>
+        <p id="r-description"></p>
+        <div class="boutons">
+          <a id="r-lien" target="_blank" rel="noopener" class="principal">Voir sur Crunchyroll</a>
+          <button id="autre" type="button">Un autre</button>
+          <button id="plus-tard" type="button">Plus tard</button>
+          <button id="deja-vu" type="button">Déjà vu</button>
+          <button id="pas-interesse" type="button">Pas intéressé</button>
+        </div>
+      </div>
+    </article>
+    <p id="aucun" hidden>Aucun anime ne correspond à ces critères.</p>
+
+    <!-- Animes gardés pour plus tard -->
+    <details id="plus-tard-liste" class="liste">
+      <summary>À voir plus tard (<span id="nb-plus-tard">0</span>)</summary>
+      <ul id="liste-plus-tard"></ul>
+    </details>
+
+    <!-- Animes écartés -->
+    <details id="ecartes" class="liste">
+      <summary>Écartés (<span id="nb-ecartes">0</span>)</summary>
+      <ul id="liste-ecartes"></ul>
+    </details>
+
+    <footer class="petit" id="pied"></footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
