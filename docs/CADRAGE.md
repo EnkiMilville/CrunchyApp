@@ -61,3 +61,15 @@ l'ambiance et la note**, en rapprochant les titres.
   candidats sans répétition (remis à zéro quand un critère change).
   Genres et ambiances choisis : l'anime doit tous les avoir.
 - Les résumés Crunchyroll finissent souvent par « ... » : c'est leur texte d'origine, pas une coupure.
+
+## Ambiances validées (2026-12-20)
+- Comédies romantiques légères (Horimiya, Nagatoro) : gardées dans « Détente ».
+- « Drôle » : laissé large (genre Comédie ou tags d'humour), pas de version plus stricte.
+- Pas d'ambiance « Romantique » : le genre Romance suffit.
+- Films : nom de la série ajouté devant le titre quand Crunchyroll l'omet (slug de la série, sinon titre AniList).
+- Pas d'export / import des listes : tout se fera sur le téléphone.
+- Titres Crunchyroll absents de la liste AniList « licenciés Crunchyroll » (ex. Made in Abyss, rattaché
+  à HIDIVE) : `outils/completer_anilist.py` les cherche par nom (puis par slug) et n'accepte que les
+  correspondances sûres → `donnees/brut/anilist_complement.json`. 31 animes du catalogue restent sans AniList.
+- **Ordre de mise à jour** : recuperer_crunchyroll → recuperer_anilist → completer_anilist → construire_catalogue
+  (puis, pour juger : comparer_sources, apercu_ambiances).

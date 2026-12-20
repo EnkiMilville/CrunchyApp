@@ -17,11 +17,8 @@ ID_CRUNCHYROLL = 5  # identifiant de Crunchyroll parmi les sources de liens AniL
 PAR_PAGE = 50
 PAUSE = 2.1  # AniList limite à 30 requêtes par minute en ce moment
 
-REQUETE = """
-query ($page: Int) {
-  Page(page: $page, perPage: %d) {
-    pageInfo { hasNextPage }
-    media(type: ANIME, licensedById: %d, sort: ID) {
+# Champs demandés pour chaque anime (repris par completer_anilist.py).
+CHAMPS = """
       id
       title { romaji english native }
       synonyms
@@ -36,10 +33,16 @@ query ($page: Int) {
       coverImage { large }
       externalLinks { site url }
       relations { edges { relationType node { id type } } }
-    }
+"""
+
+REQUETE = """
+query ($page: Int) {
+  Page(page: $page, perPage: %d) {
+    pageInfo { hasNextPage }
+    media(type: ANIME, licensedById: %d, sort: ID) { %s }
   }
 }
-""" % (PAR_PAGE, ID_CRUNCHYROLL)
+""" % (PAR_PAGE, ID_CRUNCHYROLL, CHAMPS)
 
 
 def simplifier(media):

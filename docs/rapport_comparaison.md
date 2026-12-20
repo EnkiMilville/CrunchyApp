@@ -17,45 +17,45 @@
 
 ## Rapprochement
 
-- Titres Crunchyroll FR retrouvés dans AniList : 1455 (90 %)
-  - par lien : 1381, par titre seul : 74
-- Avec sous-titres FR mais absents d'AniList : 100
-  - exemples : Akagi (Drama), Anime Awards 2021 par Crunchyroll, Anime Crimes Division, AnimeJapan Awards, Another Journey to the West, Basilisk: The Ouka Ninja Scroll, Binan Kôkô Chikyû Bôei-bu, Bobobo-bo Bo-bobo, BONES 25: DREAMING FORWARD, Captain Tsubasa, Chain Chronicle, CHERRY MAGIC! THIRTY YEARS OF VIRGINITY CAN MAKE YOU A WIZARD?! (Live-Action Drama), Chiko, l'héritière de Cent-Visages, Cobra the Animation, Cobra the Animation: The Psychogun, Cobra the Animation: Time Drive, Code Geass - Akito the Exiled, Digimon Data Squad, Digimon Frontier, Digimon Tamers, Dragon Ball Z Kai, Dreamland, Food Wars! Shokugeki no Soma, FreakAngels, GANGSTA., Genesis Climber MOSPEADA, Genshin Impact V7.0 Featured Videos, given (Live-Action Series), GXYZ123, Hakuoki ~Demon of the Fleeting Blossom~
-- Œuvres AniList introuvables dans Crunchyroll FR : 773 (ce qu'AniList seul proposerait à tort, ou titres mal rapprochés)
+- Titres Crunchyroll FR retrouvés dans AniList : 1513 (93 %)
+  - par lien : 1381, par titre seul : 74, par recherche : 58
+- Avec sous-titres FR mais absents d'AniList : 42
+  - exemples : Akagi (Drama), Anime Awards 2021 par Crunchyroll, Anime Crimes Division, AnimeJapan Awards, BONES 25: DREAMING FORWARD, CHERRY MAGIC! THIRTY YEARS OF VIRGINITY CAN MAKE YOU A WIZARD?! (Live-Action Drama), Chiko, l'héritière de Cent-Visages, Cobra the Animation: The Psychogun, Code Geass - Akito the Exiled, Dreamland, FreakAngels, Genshin Impact V7.0 Featured Videos, given (Live-Action Series), GXYZ123, Hakuoki ~Demon of the Fleeting Blossom~ (Drama), Happy-Go-Lucky Days, High Guardian Spice, IDOLiSH7 the Movie LIVE 4bit BEYOND THE PERiOD, Karna The Guardian, MONOGATARI Series, Muhyo & Rôji – Bureau d'investigation des affaires du paranormal, Onyx Equinox, Re:ZERO Shorts, RoOT - Route of OddTaxi -, the Garden of sinners, The Prince of Tennis Movies, Wake Up, Girls! ZOO, Bokuai Kimiai Film: To Me, The One Who Loved You, Date A Live: Mayuri Judgment, Documentaire
+- Œuvres AniList introuvables dans Crunchyroll FR : 768 (ce qu'AniList seul proposerait à tort, ou titres mal rapprochés)
   - les plus populaires : Fullmetal Alchemist: Brotherhood, Your Name., Assassination Classroom, ERASED, Steins;Gate, Toradora!, Cowboy Bebop, Death Parade, Angel Beats!, Charlotte, Overlord, Food Wars!, Soul Eater, Another, My Teen Romantic Comedy SNAFU, Gurren Lagann, Love, Chunibyo & Other Delusions, Hyouka, Bakemonogatari, High School DxD, Samurai Champloo, K-ON!, Elfen Lied, The Pet Girl of Sakurasou, Nisekoi
 
 ## Ambiances (titres Crunchyroll avec sous-titres FR et retrouvés dans AniList)
 
-- Détente : 536 (42 %)
-- Émouvant : 300 (23 %)
-- Sombre : 256 (20 %)
-- Drôle : 620 (48 %)
-- Épique : 440 (34 %)
-- Tension : 259 (20 %)
-- Aucune ambiance : 113 (9 %)
-- Avec une note AniList : 1287 (100 %)
+- Détente : 389 (29 %)
+- Émouvant : 87 (6 %)
+- Sombre : 152 (11 %)
+- Drôle : 627 (47 %)
+- Épique : 474 (35 %)
+- Tension : 158 (12 %)
+- Aucune ambiance : 179 (13 %)
+- Avec une note AniList : 1345 (100 %)
 
 ## Échantillon au hasard (pour juger à l'œil)
 
 | Titre | Catégories Crunchyroll | Genres AniList | Ambiances | Note |
 |---|---|---|---|---|
-| Fafner | Sci-Fi, Action, Drama, Shonen | Drama, Mecha, Sci-Fi | Sombre, Épique | 69 |
-| VERTEX FORCE | Action, Sci-Fi | Action, Mecha | Épique | 54 |
-| BIRDIE WING -Golf Girls' Story- | Sports | Drama, Slice of Life, Sports | Détente | 73 |
-| La Sorcière invincible tueuse de Slime depuis 300 ans | Fantasy, Comedy, Shonen | Adventure, Comedy, Fantasy, Slice of Life | Détente, Émouvant, Drôle | 68 |
-| Dimension W | Action, Adventure, Drama, Sci-Fi, Seinen | Action, Sci-Fi |  | 68 |
-| The Greatest Demon Lord Is Reborn as a Typical Nobody | Action, Adventure, Comedy, Fantasy, Seinen | Action, Ecchi, Fantasy, Romance |  | 62 |
-| Spiritpact | Action, Romance, Comedy, Supernatural | Action, Supernatural |  | 67 |
-| Teogonia | Action, Fantasy, Seinen | Action, Fantasy | Détente, Tension | 67 |
-| PSYREN | Action, Thriller, Sci-Fi, Shonen | Action, Adventure, Sci-Fi | Sombre, Épique, Tension | 69 |
-| Inferno Cop | Action, Comedy, Supernatural | Action, Comedy | Drôle | 69 |
-| Comic Girls | Comedy, Seinen | Comedy, Slice of Life | Détente, Émouvant, Drôle | 72 |
-| The Exiled Heavy Knight Knows How to Game the System | Action, Fantasy, Adventure | Action, Fantasy | Sombre, Épique | 68 |
+| EAGLE TALON ~Golden Spell~ | Comedy | Comedy, Supernatural | Drôle | 54 |
+| True Cooking Master Boy | Slice of Life, Comedy, Drama, Shonen | Comedy | Drôle | 60 |
+| Betrothed to My Sister's Ex | Romance, Drama, Josei | Drama, Fantasy, Romance | Détente | 73 |
+| Knights of Sidonia | Sci-Fi, Action, Drama, Seinen | Action, Fantasy, Mecha, Sci-Fi | Sombre, Épique, Tension | 73 |
+| Detectives These Days Are Crazy! | Comedy, Seinen | Comedy, Mystery | Drôle | 71 |
+| The Daily Life of the Immortal King | Fantasy, Action, Comedy, Supernatural | Action, Adventure, Comedy, Fantasy | Drôle, Épique | 73 |
+| SING "YESTERDAY" FOR ME | Romance, Comedy, Drama, Seinen | Drama, Romance, Slice of Life | Détente, Émouvant | 67 |
+| Super Lovers | Romance, Comedy, Drama, Shojo | Comedy, Drama, Romance, Slice of Life | Drôle | 60 |
+| That Time I Got Reincarnated as a Slime The Movie: Scarlet Bond | Fantasy, Adventure, Comedy | Action, Adventure, Comedy, Fantasy | Drôle, Épique | 77 |
+| Planet With | Sci-Fi, Action, Seinen | Action, Mecha, Sci-Fi | Drôle, Épique | 69 |
+| I'M KODAMA KAWASHIRI | Comedy | Slice of Life | Détente | 53 |
+| City Hunter | Action, Comedy, Romance, Shonen | Action, Comedy, Mystery | Drôle | 76 |
+| That is the Bottleneck | Comedy | Comedy, Mystery | Drôle | 53 |
 | Alderamin on the Sky | Action, Drama, Fantasy, Seinen | Action, Adventure, Drama, Fantasy | Épique | 73 |
-| Recovery of an MMO Junkie | Romance, Comedy | Comedy, Fantasy, Romance, Slice of Life | Détente, Drôle | 73 |
-| Shoot! Goal to the Future | Sports, Shonen | Sports |  | 48 |
-| Departures | Supernatural, Action, Romance | Action, Ecchi, Fantasy, Romance | Épique | 66 |
+| Promise of Wizard | Fantasy, Action, Josei | Fantasy |  | 52 |
+| Sengoku Youko | Fantasy, Adventure, Drama, Shonen | Action, Adventure, Fantasy | Épique | 69 |
+| X | Fantasy, Action, Drama, Thriller, Shojo | Action, Drama, Fantasy, Romance | Épique | 69 |
 | 2.43: Seiin High School Boys Volleyball Team | Sports, Drama, Josei | Drama, Slice of Life, Sports | Détente, Émouvant | 59 |
-| Sonny Boy | Fantasy, Sci-Fi | Drama, Mystery, Psychological, Sci-Fi, Supernatural | Émouvant, Sombre, Épique, Tension | 78 |
-| Let’s go KAIKIGUMI | Comedy, Supernatural | Comedy, Horror, Supernatural | Sombre, Drôle | 64 |
-| Kaijû Girl Carameliser | Supernatural, Sci-Fi, Comedy, Romance, Seinen | Comedy, Romance, Supernatural | Émouvant, Drôle, Épique | 75 |
+| Shônen Ashibe Go! Go! Goma-chan | Comedy, Seinen | Comedy, Slice of Life | Détente, Drôle | 55 |
+| Last Period – The Journey to the End of the Despair | Fantasy, Action, Adventure, Comedy | Action, Adventure, Comedy, Fantasy | Drôle, Épique | 60 |

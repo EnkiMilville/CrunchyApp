@@ -10,7 +10,7 @@ from datetime import date
 from pathlib import Path
 
 from ambiances import ambiances
-from comparer_sources import lire, principale, rapprocher
+from comparer_sources import lire, lire_complement, normaliser, principale, rapprocher
 from reseau import ecrire_json
 
 RACINE = Path(__file__).resolve().parent.parent
@@ -48,7 +48,55 @@ def nettoyer_description(texte):
     return re.sub(r"\n{3,}", "\n\n", texte).strip()
 
 
-def fiche(c, entrees_anilist):
+MOTS_VIDES = {"the", "a", "an", "le", "la", "les", "l", "un", "une", "de", "du", "des"}
+
+
+def mots(texte):
+    return [normaliser(m) for m in re.split(r"[\s\-:,!?.–]+", texte) if normaliser(m)]
+
+
+def deja_nomme(titre, nom, slug):
+    """Vrai si le titre cite déjà la série, même dans une autre langue.
+
+    Test simple : le premier mot significatif du titre figure dans le nom ou le slug de la série
+    (« Spy Family Code White » / SPY x FAMILY, « Yuru Camp – Le film » / Yuru Camp – Au grand air).
+    """
+    if normaliser(nom) in normaliser(titre):  # « Odd Taxi In The Woods » / ODDTAXI
+        return True
+    significatifs = [m for m in mots(titre) if m not in MOTS_VIDES and len(m) >= 3]
+    return bool(significatifs) and significatifs[0] in set(mots(nom)) | set(mots(slug))
+
+
+def titre_complet(c, p, series):
+    """Titre d'un film avec le nom de sa série quand Crunchyroll l'omet.
+
+    1. Le slug du film commence souvent par celui de sa série : « Vie ardente » a pour slug
+       kabaneri-of-the-iron-fortress-life-that-burns -> « Kabaneri of the Iron Fortress – Vie ardente ».
+       `series` : liste (slug, titre) des séries du catalogue.
+    2. Sinon, si le titre AniList contient le titre Crunchyroll en plus long, on prend celui
+       d'AniList : « Reminiscence Arc » -> « The Irregular at Magic High School: Reminiscence Arc ».
+    """
+    titre = c["titre"]
+    if c["type"] != "film":
+        return titre
+    # Série au slug le plus long qui préfixe celui du film (au moins 6 caractères, pour éviter
+    # les faux amis), sauf si son nom figure déjà dans le titre.
+    possibles = [(slug, nom) for slug, nom in series
+                 if len(slug) >= 6 and c["slug"].startswith(slug + "-")]
+    if possibles:
+        slug, nom = max(possibles, key=lambda s: len(s[0]))
+        nom = re.sub(r"\s*\((série|vosta|sub|vf)\)", "", nom, flags=re.IGNORECASE)
+        if deja_nomme(titre, nom, slug):
+            return titre
+        return f"{nom} – {titre}"
+    if p:
+        court, long_ = normaliser(titre), normaliser(p["titre"])
+        if court and court in long_ and len(long_) > len(court):
+            return p["titre"]
+    return titre
+
+
+def fiche(c, entrees_anilist, series):
     """Fiche d'un anime pour la page. `entrees_anilist` peut être vide."""
     p = principale(entrees_anilist) if entrees_anilist else None
     genres = {GENRES[g] for g in c["categories"] if g in GENRES}
@@ -56,7 +104,7 @@ def fiche(c, entrees_anilist):
         genres |= {GENRES[g] for g in p["genres"] if g in GENRES}
     description = c["description"] or (nettoyer_description(p["description"]) if p else "")
     return {
-        "titre": c["titre"],
+        "titre": titre_complet(c, p, series),
         "description": description,
         "type": c["type"],
         "genres": sorted(genres),
@@ -71,9 +119,10 @@ def fiche(c, entrees_anilist):
 
 def main():
     crunchy, anilist = lire("crunchyroll.json"), lire("anilist.json")
-    associations, _ = rapprocher(crunchy, anilist)
+    associations, _ = rapprocher(crunchy, anilist, lire_complement())
     gardes = [c for c in crunchy if "fr-FR" in c["sous_titres"] and est_un_anime(c)]
-    animes = [fiche(c, associations.get(c["id"], [])) for c in gardes]
+    series = [(c["slug"], c["titre"]) for c in crunchy if c["type"] == "serie" and c["slug"]]
+    animes = [fiche(c, associations.get(c["id"], []), series) for c in gardes]
     animes.sort(key=lambda a: a["titre"].lower())
     ecrire_json(SORTIE, {"mise_a_jour": date.today().isoformat(), "animes": animes})
     print(f"{len(animes)} animes écrits dans {SORTIE.relative_to(RACINE)} "

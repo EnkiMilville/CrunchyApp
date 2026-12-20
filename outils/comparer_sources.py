@@ -61,11 +61,18 @@ def groupes_anilist(entrees):
     return {i: racine(i) for i in parent}
 
 
-def rapprocher(crunchy, anilist):
+def lire_complement():
+    """Correspondances trouvées par recherche (completer_anilist.py), vide si pas encore lancé."""
+    chemin = BRUT / "anilist_complement.json"
+    return json.loads(chemin.read_text(encoding="utf-8")) if chemin.exists() else {}
+
+
+def rapprocher(crunchy, anilist, complement=None):
     """Associe à chaque série Crunchyroll les entrées AniList correspondantes.
 
-    Par lien d'abord (identifiant, puis slug), puis par titre. Renvoie
-    {id Crunchyroll: [entrées AniList]} et {id Crunchyroll: "lien" | "titre"}.
+    Par lien d'abord (identifiant, puis slug), puis par titre, enfin par le complément
+    {id Crunchyroll: entrée AniList} trouvé par recherche. Renvoie
+    {id Crunchyroll: [entrées AniList]} et {id Crunchyroll: "lien" | "titre" | "recherche"}.
     """
     par_id = {c["id"]: c for c in crunchy}
     par_slug = {c["slug"]: c for c in crunchy if c["slug"]}
@@ -91,6 +98,10 @@ def rapprocher(crunchy, anilist):
             # Une seule association par lien suffit à classer la série « par lien ».
             if methode.get(trouve["id"]) != "lien":
                 methode[trouve["id"]] = comment
+    for id_crunchyroll, entree in (complement or {}).items():
+        if id_crunchyroll not in associations:
+            associations[id_crunchyroll] = [entree]
+            methode[id_crunchyroll] = "recherche"
     return associations, methode
 
 
@@ -106,7 +117,7 @@ def pourcent(n, total):
 def main():
     crunchy, anilist = lire("crunchyroll.json"), lire("anilist.json")
     groupes = groupes_anilist(anilist)
-    associations, methode = rapprocher(crunchy, anilist)
+    associations, methode = rapprocher(crunchy, anilist, lire_complement())
     avec_st_fr = [c for c in crunchy if "fr-FR" in c["sous_titres"]]
     l = []  # lignes du rapport
 
@@ -132,11 +143,13 @@ def main():
     nb = len(associations)
     l += [f"- Titres Crunchyroll FR retrouvés dans AniList : {pourcent(nb, len(crunchy))}"]
     l += [f"  - par lien : {sum(m == 'lien' for m in methode.values())}, "
-          f"par titre seul : {sum(m == 'titre' for m in methode.values())}"]
+          f"par titre seul : {sum(m == 'titre' for m in methode.values())}, "
+          f"par recherche : {sum(m == 'recherche' for m in methode.values())}"]
     non_trouves = [c for c in avec_st_fr if c["id"] not in associations]
     l += [f"- Avec sous-titres FR mais absents d'AniList : {len(non_trouves)}"]
     l += [f"  - exemples : {', '.join(c['titre'] for c in non_trouves[:30])}"]
-    groupes_fr = {groupes[a["id"]] for liste in associations.values() for a in liste}
+    # Les entrées trouvées par recherche ne font pas partie des groupes : ignorées ici.
+    groupes_fr = {groupes[a["id"]] for liste in associations.values() for a in liste if a["id"] in groupes}
     hors_fr = {}
     for a in anilist:
         g = groupes[a["id"]]

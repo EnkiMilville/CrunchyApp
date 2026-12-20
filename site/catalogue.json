@@ -624,11 +624,15 @@
    "type": "film",
    "genres": [
     "Drame",
-    "Thriller"
+    "Romance",
+    "Thriller",
+    "Tranche de vie"
    ],
-   "ambiances": [],
-   "note": null,
-   "popularite": 0,
+   "ambiances": [
+    "Émouvant"
+   ],
+   "note": 88,
+   "popularite": 742357,
    "annee": 2016,
    "affiche": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/99068d654f1e1d3a5b27ac67461fe48a.png",
    "lien": "https://www.crunchyroll.com/fr/series/GP5HJ84XV/a-silent-voice"
@@ -887,9 +891,11 @@
     "Aventure",
     "Fantasy"
    ],
-   "ambiances": [],
-   "note": null,
-   "popularite": 0,
+   "ambiances": [
+    "Épique"
+   ],
+   "note": 70,
+   "popularite": 23027,
    "annee": 2009,
    "affiche": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/ed861c017785d9dd1b3966b089a33160.png",
    "lien": "https://www.crunchyroll.com/fr/series/GMTE00002705/afro-samurai-resurrection"
@@ -1637,12 +1643,14 @@
    "description": "Dans son célèbre roman du XVIe siècle intitulé Voyage en Occident, Wu Cheng'en dépeint de manière saisissante un monde plein de fantaisies et de mythes. Certains affirment que son récit n'est pas une simple fiction, mais qu'elle est le fruit d'une expérience personnelle. Rejoignez-le avec ses compagnons dans un pélerinage légendaire vers les « régions occidentales »,",
    "type": "serie",
    "genres": [
+    "Action",
     "Aventure",
+    "Fantasy",
     "Surnaturel"
    ],
    "ambiances": [],
-   "note": null,
-   "popularite": 0,
+   "note": 57,
+   "popularite": 1433,
    "annee": 2024,
    "affiche": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/27bdcddbbf8b3a09f682aa7c2c9bbe6d.png",
    "lien": "https://www.crunchyroll.com/fr/series/GEXH3W24Z/another-journey-to-the-west"
@@ -2211,11 +2219,15 @@
    "description": "Le tournoi interlycées national approche à grands pas, et les six membres du club de GRS masculine du lycée Ao se préparent à donner le meilleur d'eux-mêmes.",
    "type": "film",
    "genres": [
+    "Comédie",
+    "Drame",
     "Sport"
    ],
-   "ambiances": [],
-   "note": null,
-   "popularite": 0,
+   "ambiances": [
+    "Drôle"
+   ],
+   "note": 76,
+   "popularite": 9026,
    "annee": 2022,
    "affiche": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/18740d523f1aaff41fb501ca2b6fde43.png",
    "lien": "https://www.crunchyroll.com/fr/series/GMTE00261534/backflip-the-movie"
@@ -2401,8 +2413,8 @@
     "Seinen"
    ],
    "ambiances": [],
-   "note": null,
-   "popularite": 0,
+   "note": 53,
+   "popularite": 10233,
    "annee": 2018,
    "affiche": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/a09cc11f7c13597798144b3b767115fa.png",
    "lien": "https://www.crunchyroll.com/fr/series/G6NQ9PX36/basilisk-the-ouka-ninja-scroll"
@@ -2615,11 +2627,18 @@
    "type": "serie",
    "genres": [
     "Comédie",
-    "Fantasy"
+    "Fantasy",
+    "Magical girl",
+    "Science-fiction",
+    "Tranche de vie"
    ],
-   "ambiances": [],
-   "note": null,
-   "popularite": 0,
+   "ambiances": [
+    "Détente",
+    "Drôle",
+    "Épique"
+   ],
+   "note": 63,
+   "popularite": 18128,
    "annee": 2015,
    "affiche": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/a47276bf2967e4e846a2933c0ee64b15.png",
    "lien": "https://www.crunchyroll.com/fr/series/GRZX20P8Y/cute-high-earth-defense-club"
@@ -2630,11 +2649,17 @@
    "type": "film",
    "genres": [
     "Comédie",
-    "Fantasy"
+    "Fantasy",
+    "Magical girl",
+    "Tranche de vie"
    ],
-   "ambiances": [],
-   "note": null,
-   "popularite": 0,
+   "ambiances": [
+    "Détente",
+    "Drôle",
+    "Épique"
+   ],
+   "note": 65,
+   "popularite": 3010,
    "annee": 2017,
    "affiche": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/a47276bf2967e4e846a2933c0ee64b15.png",
    "lien": "https://www.crunchyroll.com/fr/series/GMTE00309921/cute-high-earth-defense-club-love-love-love"
@@ -2796,7 +2821,7 @@
    "lien": "https://www.crunchyroll.com/fr/series/GZJH3DPK0/blade-runner-black-lotus"
   },
   {
-   "titre": "Bloody Escape",
+   "titre": "Bloody Escape: Bats out of Hell",
    "description": "Kisaragi, un vampire devenu cyborg suite à des expériences, cherche à s'échapper de son secteur, mais est poursuivi par plusieurs organisations. Alors qu'il est blessé dans sa fuite, il est recueilli par deux orphelins dont le destin va drastiquement changer suite à leur rencontre.",
    "type": "film",
    "genres": [
@@ -2884,9 +2909,12 @@
     "Science-fiction",
     "Shōnen"
    ],
-   "ambiances": [],
-   "note": null,
-   "popularite": 0,
+   "ambiances": [
+    "Drôle",
+    "Épique"
+   ],
+   "note": 72,
+   "popularite": 21865,
    "annee": 2003,
    "affiche": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/2ed39b43b01c54e3b9d887a1450e7587.png",
    "lien": "https://www.crunchyroll.com/fr/series/GP5HJ84EX/bobobo-bo-bo-bobo"
@@ -2917,11 +2945,15 @@
    "type": "film",
    "genres": [
     "Comédie",
-    "Musique"
+    "Musique",
+    "Tranche de vie"
    ],
-   "ambiances": [],
-   "note": null,
-   "popularite": 0,
+   "ambiances": [
+    "Détente",
+    "Drôle"
+   ],
+   "note": 83,
+   "popularite": 26797,
    "annee": 2024,
    "affiche": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/9eee65f382896bb7d4a4bdedb4de2cd1.png",
    "lien": "https://www.crunchyroll.com/fr/series/GMTE00347627/bocchi-the-rock-recap-part-1"
@@ -2932,11 +2964,15 @@
    "type": "film",
    "genres": [
     "Comédie",
-    "Musique"
+    "Musique",
+    "Tranche de vie"
    ],
-   "ambiances": [],
-   "note": null,
-   "popularite": 0,
+   "ambiances": [
+    "Détente",
+    "Drôle"
+   ],
+   "note": 84,
+   "popularite": 14291,
    "annee": 2024,
    "affiche": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/e0390e357ccff79247c3f4237e7bc3b7.png",
    "lien": "https://www.crunchyroll.com/fr/series/GMTE00347635/bocchi-the-rock-recap-part-2"
@@ -3239,11 +3275,16 @@
    "type": "film",
    "genres": [
     "Action",
+    "Comédie",
+    "Mystère",
     "Surnaturel"
    ],
-   "ambiances": [],
-   "note": null,
-   "popularite": 0,
+   "ambiances": [
+    "Drôle",
+    "Épique"
+   ],
+   "note": 78,
+   "popularite": 91155,
    "annee": 2018,
    "affiche": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/8d7df9baede5c62d1751a0e439011068.png",
    "lien": "https://www.crunchyroll.com/fr/series/GMTE00089650/bungo-stray-dogs---dead-apple"
@@ -3430,8 +3471,8 @@
     "Sport"
    ],
    "ambiances": [],
-   "note": null,
-   "popularite": 0,
+   "note": 71,
+   "popularite": 20560,
    "annee": 2018,
    "affiche": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/a8597740267a69712ea24136c0df1a11.png",
    "lien": "https://www.crunchyroll.com/fr/series/GZJH3D7G9/captain-tsubasa-2018"
@@ -3577,9 +3618,11 @@
     "Aventure",
     "Fantasy"
    ],
-   "ambiances": [],
-   "note": null,
-   "popularite": 0,
+   "ambiances": [
+    "Épique"
+   ],
+   "note": 62,
+   "popularite": 28507,
    "annee": 2017,
    "affiche": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/cb4b81c71f2309c43512ca882ed98ebe.jpg",
    "lien": "https://www.crunchyroll.com/fr/series/GY8VQJM0Y/chain-chronicle---the-light-of-haecceitas--"
@@ -3923,10 +3966,16 @@
    "titre": "City Hunter Shinjuku Private Eyes (Sub)",
    "description": "XYZ Stands for Action!\r\n\r\nRyo Saeba is back, bringing the flavors of the 1980s to 2019! When gorgeous model Ai Shindo finds herself stalked by mysterious men, she comes to Ryo and his crew for protection. While he tries to hunt down the potential assassins (and maybe score a little nookie in the process), he ends up catching wind of a superweapon shipment landing in Shinjuku very soon. Could the two be connected? And with City Hunter on the case, will Tokyo survive the night?!",
    "type": "film",
-   "genres": [],
-   "ambiances": [],
-   "note": null,
-   "popularite": 0,
+   "genres": [
+    "Action",
+    "Comédie",
+    "Mystère"
+   ],
+   "ambiances": [
+    "Drôle"
+   ],
+   "note": 72,
+   "popularite": 4968,
    "annee": 2020,
    "affiche": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/254c4cc9d47136e8bb38c182a96b019a.jpg",
    "lien": "https://www.crunchyroll.com/fr/series/GMTE00192691/city-hunter-shinjuku-private-eyes-sub"
@@ -4013,8 +4062,8 @@
     "Science-fiction"
    ],
    "ambiances": [],
-   "note": null,
-   "popularite": 0,
+   "note": 66,
+   "popularite": 2522,
    "annee": 2010,
    "affiche": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/a822e2ff2a8a741da2185228d39d7af5.png",
    "lien": "https://www.crunchyroll.com/fr/series/GEXH3W49W/cobra-the-animation"
@@ -4045,8 +4094,8 @@
     "Science-fiction"
    ],
    "ambiances": [],
-   "note": null,
-   "popularite": 0,
+   "note": 65,
+   "popularite": 1608,
    "annee": 2009,
    "affiche": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/7bf30c14cfd1eb5e05a2ad5bede93f34.png",
    "lien": "https://www.crunchyroll.com/fr/series/GT00324719/cobra-the-animation-time-drive"
@@ -4541,13 +4590,19 @@
    "lien": "https://www.crunchyroll.com/fr/series/GY8VEQ95Y/darling-in-the-franxx"
   },
   {
-   "titre": "Date A Bullet",
+   "titre": "Date A Bullet: Dead or Bullet & Nightmare or Queen",
    "description": "Dead or Bullet La dimension voisine – un monde où existait des esprits à la puissance digne des pires calamités. Mais depuis la disparition des esprits de ce monde, il est devenu le champ de bataille de jeunes filles nommées \"quasi-esprits\". Malkuth est l'un des territoires de cette dimension voisine. C'est là que se réveille l'esprit Tokisaki Kurumi… Elle ignore pourquoi et comment elle a...",
    "type": "film",
-   "genres": [],
-   "ambiances": [],
-   "note": null,
-   "popularite": 0,
+   "genres": [
+    "Science-fiction"
+   ],
+   "ambiances": [
+    "Sombre",
+    "Épique",
+    "Tension"
+   ],
+   "note": 74,
+   "popularite": 34632,
    "annee": 2020,
    "affiche": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/4528602e663dcefe4ad203633458c334.png",
    "lien": "https://www.crunchyroll.com/fr/series/GMTE00107121/date-a-bullet"
@@ -4648,22 +4703,6 @@
    "annee": 2024,
    "affiche": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/5943d93874b9075d129fd7262cd80195.png",
    "lien": "https://www.crunchyroll.com/fr/series/G8DHV7827/dead-dead-demons-dededede-destruction"
-  },
-  {
-   "titre": "Dead Girls",
-   "description": "Plusieurs siècles après leur victoire et l'amnésie qui s'en est suivie, Kate et ses amies arrêtent des criminels recherchés et sont connues sous le nom de Dead Girls. Elles n'ont aucun souvenir de leur vie avant leur réveil dans le Red Garden lorsqu'elles avaient 17 ans. De mystérieux nouveaux élèves de leur école viennent bouleverser leur quotidien et raviver leurs interrogations.",
-   "type": "film",
-   "genres": [
-    "Drame",
-    "Surnaturel",
-    "Thriller"
-   ],
-   "ambiances": [],
-   "note": null,
-   "popularite": 0,
-   "annee": 2007,
-   "affiche": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/6eeaadc4bf7536cfec57d017da0658c8.png",
-   "lien": "https://www.crunchyroll.com/fr/series/GMTE00003309/red-garden-ova-dead-girls"
   },
   {
    "titre": "Dead Mount Death Play",
@@ -4948,26 +4987,6 @@
    "lien": "https://www.crunchyroll.com/fr/series/GYVN3Q136/denki-gai"
   },
   {
-   "titre": "Departures",
-   "description": "Les conflits démoniaques achevés, Basara et ses amies profitent paisiblement de leur vie, jusqu'au beau jour où les doyens du village des héros leur envoient une missive qui va bouleverser leur quotidien…",
-   "type": "film",
-   "genres": [
-    "Action",
-    "Ecchi",
-    "Fantasy",
-    "Romance",
-    "Surnaturel"
-   ],
-   "ambiances": [
-    "Épique"
-   ],
-   "note": 66,
-   "popularite": 30353,
-   "annee": 2018,
-   "affiche": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/8d534d4e6b5abfb97138b3fb29c2a238.png",
-   "lien": "https://www.crunchyroll.com/fr/series/GMTE00251166/the-testament-of-sister-new-devil-departures"
-  },
-  {
    "titre": "Desert Punk",
    "description": "La Terre est dévastée à la suite d'un conflit qui a eu lieu il y plusieurs centaines d'années. Les pillards et la violence règnent sur le désert du Grand Kanto.",
    "type": "serie",
@@ -5135,11 +5154,18 @@
    "type": "serie",
    "genres": [
     "Action",
+    "Aventure",
+    "Comédie",
+    "Drame",
+    "Fantasy",
     "Science-fiction"
    ],
-   "ambiances": [],
-   "note": null,
-   "popularite": 0,
+   "ambiances": [
+    "Drôle",
+    "Épique"
+   ],
+   "note": 67,
+   "popularite": 18785,
    "annee": 2024,
    "affiche": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/cfbb99fbf4e8ac4ea937fee07ec1db3f.jpg",
    "lien": "https://www.crunchyroll.com/fr/series/GNVHKN972/digimon-data-squad"
@@ -5149,13 +5175,18 @@
    "description": "Un groupe d'enfants est transporté dans le Digimonde, où ils doivent utiliser le pouvoir des Digi-esprits pour protéger ce monde numérique. Ensemble, ils affrontent diverses menaces et découvrent les mystères du Digimonde tout en apprenant sur eux-mêmes et leurs capacités.",
    "type": "serie",
    "genres": [
+    "Action",
     "Aventure",
     "Comédie",
-    "Fantasy"
+    "Drame",
+    "Fantasy",
+    "Science-fiction"
    ],
-   "ambiances": [],
-   "note": null,
-   "popularite": 0,
+   "ambiances": [
+    "Épique"
+   ],
+   "note": 69,
+   "popularite": 29666,
    "annee": 2002,
    "affiche": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/39b20365ed714f7d4c8b1f076431d6e6.png",
    "lien": "https://www.crunchyroll.com/fr/series/G3KHEVD7E/digimon-frontier"
@@ -5189,13 +5220,18 @@
    "description": "Dans un monde où les Digimon sont initialement connus comme un simple jeu de cartes, un groupe d'enfants découvre que ces créatures numériques sont bien réelles. Ensemble, ils deviennent des Tamers et doivent protéger leur monde des menaces provenant du Digimonde, tout en forgeant des liens forts avec leurs partenaires Digimon.4o",
    "type": "serie",
    "genres": [
+    "Action",
     "Aventure",
     "Comédie",
-    "Fantasy"
+    "Drame",
+    "Fantasy",
+    "Science-fiction"
    ],
-   "ambiances": [],
-   "note": null,
-   "popularite": 0,
+   "ambiances": [
+    "Épique"
+   ],
+   "note": 76,
+   "popularite": 39723,
    "annee": 2001,
    "affiche": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/a11050c596c87b73065f2661ecfece25.png",
    "lien": "https://www.crunchyroll.com/fr/series/GYJ0HW59G/digimon-tamers"
@@ -5556,12 +5592,17 @@
    "genres": [
     "Action",
     "Aventure",
+    "Comédie",
     "Fantasy",
     "Shōnen"
    ],
-   "ambiances": [],
-   "note": null,
-   "popularite": 0,
+   "ambiances": [
+    "Détente",
+    "Drôle",
+    "Épique"
+   ],
+   "note": 77,
+   "popularite": 101513,
    "annee": 2009,
    "affiche": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/63c9d8a8125b12cba1538a3ab32fc0e8.png",
    "lien": "https://www.crunchyroll.com/fr/series/GMEHMEWP0/dragon-ball-z-kai"
@@ -5794,25 +5835,6 @@
    "lien": "https://www.crunchyroll.com/fr/series/GT00365565/easygoing-territory-defense-by-the-optimistic-lord"
   },
   {
-   "titre": "Endless Waltz",
-   "description": "Une nouvelle menace pèse sur l’espace. La Fondation Barton est bien décidée à renverser le gouvernement de la Nation de la Sphère Terrestre. Les pilotes de Gundam et la nouvelle organisation des Preventers, menée par Lady Une, feront-ils le poids face à un nouvel ennemi… et aux démons de leur passé ?",
-   "type": "film",
-   "genres": [
-    "Action",
-    "Drame",
-    "Mecha",
-    "Science-fiction"
-   ],
-   "ambiances": [
-    "Épique"
-   ],
-   "note": 73,
-   "popularite": 11369,
-   "annee": 1998,
-   "affiche": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/066bbbda33679b4eb2dced0c06b1c4a2.png",
-   "lien": "https://www.crunchyroll.com/fr/series/GMTE00129209/mobile-suit-gundam-wing-endless-waltz"
-  },
-  {
    "titre": "Engage Kiss",
    "description": "Bayron City, ville de type Mega-Float située dans l'océan Pacifique, n’appartient à aucune nation particulière. Grâce à sa mine d'Orgonium, une nouvelle ressource énergétique, elle est devenue le centre d’intérêt du monde entier. Pour autant, on signale des apparitions de démons appelés \"D Hazards\" dont seule une poignée de personnes connaissent l'existence. Shu, un jeune homme vivant à Bayron...",
    "type": "serie",
@@ -5846,22 +5868,6 @@
    "annee": 2026,
    "affiche": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/c08b7f21e55ec4ada561882dc8468e96.png",
    "lien": "https://www.crunchyroll.com/fr/series/GT00371659/eren-the-southpaw"
-  },
-  {
-   "titre": "Espoirs fédérés",
-   "description": "Film récapitulatif des épisodes 1 à 6 de la série.",
-   "type": "film",
-   "genres": [
-    "Action",
-    "Drame",
-    "Thriller"
-   ],
-   "ambiances": [],
-   "note": null,
-   "popularite": 0,
-   "annee": 2016,
-   "affiche": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/5462e7546030bb11bca764e07b559b39.png",
-   "lien": "https://www.crunchyroll.com/fr/series/GMTE00193059/kabaneri-of-the-iron-fortress-light-that-gathers"
   },
   {
    "titre": "ESTAB LIFE: Great Escape",
@@ -6181,6 +6187,21 @@
    "lien": "https://www.crunchyroll.com/fr/series/GDKHZE431/farewell-my-dear-cramer"
   },
   {
+   "titre": "Farewell, My Dear Cramer – First Touch",
+   "description": "À son entrée au collège, Nozomi Onda souhaite continuer à jouer au football, comme elle le faisait en primaire. Lors de son premier match dans un tournoi officiel, elle se rend compte que jouer avec des garçons n'est plus aussi facile qu'avant. Le jeu est plus physique et les différences de morphologie se sont accentuées. Nozomi ne se décourage pas pour autant, mais elle va devoir se battre...",
+   "type": "film",
+   "genres": [
+    "Drame",
+    "Sport"
+   ],
+   "ambiances": [],
+   "note": 68,
+   "popularite": 5431,
+   "annee": 2021,
+   "affiche": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/18610fa04a88351b31ec4ceecfbaad7c.png",
+   "lien": "https://www.crunchyroll.com/fr/series/GMTE00192553/farewell-my-dear-cramer-first-touch"
+  },
+  {
    "titre": "Farmagia",
    "description": "Dans le monde de Felicidad, des fermiers connus sous le nom de Farmagia élèvent des monstres sous le règne paisible du Magus Diluculum. À la mort de ce dernier, de nombreux opportunistes cherchent à utiliser ces créatures pour s'emparer du pouvoir. Ce conflit atteint la ville de Centvelt, forçant le résident Farmagia Ten et ses amis à rejoindre la bataille contre le nouveau dirigeant despotique...",
    "type": "serie",
@@ -6300,21 +6321,6 @@
    "lien": "https://www.crunchyroll.com/fr/series/G0XHWM1MK/firefighter-daigo-rescuer-in-orange"
   },
   {
-   "titre": "First Touch",
-   "description": "À son entrée au collège, Nozomi Onda souhaite continuer à jouer au football, comme elle le faisait en primaire. Lors de son premier match dans un tournoi officiel, elle se rend compte que jouer avec des garçons n'est plus aussi facile qu'avant. Le jeu est plus physique et les différences de morphologie se sont accentuées. Nozomi ne se décourage pas pour autant, mais elle va devoir se battre...",
-   "type": "film",
-   "genres": [
-    "Drame",
-    "Sport"
-   ],
-   "ambiances": [],
-   "note": null,
-   "popularite": 0,
-   "annee": 2021,
-   "affiche": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/18610fa04a88351b31ec4ceecfbaad7c.png",
-   "lien": "https://www.crunchyroll.com/fr/series/GMTE00192553/farewell-my-dear-cramer-first-touch"
-  },
-  {
    "titre": "Fist of the North Star",
    "description": "It's the year 199x, and Earth burns with the fires of a nuclear holocaust. On the charred remains of the planet's surface, humans struggle desperately to survive a fearful world. The young wanderer Kenshiro rises to stand against the violent reality. Upon his chest are seven scars in the shape of the North Star!",
    "type": "serie",
@@ -6398,11 +6404,14 @@
    "genres": [
     "Comédie",
     "Drame",
+    "Ecchi",
     "Shōnen"
    ],
-   "ambiances": [],
-   "note": null,
-   "popularite": 0,
+   "ambiances": [
+    "Drôle"
+   ],
+   "note": 71,
+   "popularite": 35645,
    "annee": 2015,
    "affiche": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/7f598cfbcce6f8123858ff47ec72bd80.png",
    "lien": "https://www.crunchyroll.com/fr/series/G6GG91P26/food-wars"
@@ -6427,7 +6436,7 @@
    "lien": "https://www.crunchyroll.com/fr/series/GY9P3ME4R/locodol"
   },
   {
-   "titre": "For Whom The Alchemist Exists",
+   "titre": "For Whom The Alchemist Exists The Movie",
    "description": "L’Alchemia, qui régit le continent de Babel, n’est plus. Les démons des ténèbres prennent petit à petit place, dans ce monde devenu désolé. Dans la vie de tous les jours, Kasumi est une élève un peu maladroite. Son quotidien changera quand elle se verra invoquée dans le continent de Babel.",
    "type": "film",
    "genres": [
@@ -6729,6 +6738,27 @@
    "lien": "https://www.crunchyroll.com/fr/series/GMEHMEWK0/fuuto-pi"
   },
   {
+   "titre": "FUUTO PI – Le portait de Kamen Rider Skull",
+   "description": "Shotaro raconte à Tokime sa rencontre avec son ex-patron et ses débuts comme détective à l’agence Narumi.",
+   "type": "film",
+   "genres": [
+    "Action",
+    "Drame",
+    "Mystère",
+    "Science-fiction",
+    "Surnaturel"
+   ],
+   "ambiances": [
+    "Épique",
+    "Tension"
+   ],
+   "note": 75,
+   "popularite": 3565,
+   "annee": 2024,
+   "affiche": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/7392f55c675fc1b257225a24f67b6515.png",
+   "lien": "https://www.crunchyroll.com/fr/series/GMTE00355226/fuuto-pi-the-portrait-of-kamen-rider-skull"
+  },
+  {
    "titre": "FX Fighter Kurumi-chan",
    "description": "Achetez ! Vendez ! Faites des profits… ou perdez tout ! Étudiante à l’université, Kurumi Fukuga se lance dans l’univers du trading afin de récupérer les 20 millions de yens que sa défunte mère avait perdus. Aux côtés de trois autres négociatrices de la finance, elle va affronter des marchés volatils où chaque décision peut mener à la fortune… ou à la ruine !",
    "type": "serie",
@@ -6931,9 +6961,12 @@
     "Seinen",
     "Thriller"
    ],
-   "ambiances": [],
-   "note": null,
-   "popularite": 0,
+   "ambiances": [
+    "Épique",
+    "Tension"
+   ],
+   "note": 72,
+   "popularite": 139654,
    "annee": 2015,
    "affiche": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/77fc4842d73e6ecf2efa940e9ed40e2d.png",
    "lien": "https://www.crunchyroll.com/fr/series/GR09GQZMR/gangsta"
@@ -7030,11 +7063,14 @@
    "type": "serie",
    "genres": [
     "Action",
+    "Mecha",
     "Science-fiction"
    ],
-   "ambiances": [],
-   "note": null,
-   "popularite": 0,
+   "ambiances": [
+    "Épique"
+   ],
+   "note": 65,
+   "popularite": 3447,
    "annee": 1983,
    "affiche": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/9dcb903002937266bd4c82a88a8a7698.png",
    "lien": "https://www.crunchyroll.com/fr/series/G24H1NW50/genesis-climber-mospeada"
@@ -7846,9 +7882,12 @@
     "Josei",
     "Surnaturel"
    ],
-   "ambiances": [],
-   "note": null,
-   "popularite": 0,
+   "ambiances": [
+    "Sombre",
+    "Épique"
+   ],
+   "note": 66,
+   "popularite": 2036,
    "annee": 2021,
    "affiche": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/cd74d344acff3388fe6444a448d93f57.png",
    "lien": "https://www.crunchyroll.com/fr/series/GT00251651/hakuoki-demon-of-the-fleeting-blossom"
@@ -8278,13 +8317,20 @@
    "description": "Loin de la métropole, au milieu d’une nature abondante, se trouve un village reclus du nom de Hinamizawa. On raconte que ce dernier aurait dû disparaître par le passé, submergé au fond d’un barrage. Cependant, le village a subsisté, et se voit même accueillir un nouvel élève en cours d’année scolaire, nommé Maebara Keiichi. Keiichi étant habitué à la vie urbaine, il apprécie son nouveau...",
    "type": "serie",
    "genres": [
+    "Drame",
+    "Horreur",
+    "Mystère",
+    "Psychologique",
     "Shōnen",
     "Surnaturel",
     "Thriller"
    ],
-   "ambiances": [],
-   "note": null,
-   "popularite": 0,
+   "ambiances": [
+    "Sombre",
+    "Tension"
+   ],
+   "note": 69,
+   "popularite": 84189,
    "annee": 2020,
    "affiche": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/d3ca108df4c1b910a82a26dda68b800c.png",
    "lien": "https://www.crunchyroll.com/fr/series/G4PH0WXEM/higurashi-when-they-cry"
@@ -8506,8 +8552,8 @@
     "Fantasy"
    ],
    "ambiances": [],
-   "note": null,
-   "popularite": 0,
+   "note": 61,
+   "popularite": 588,
    "annee": 2024,
    "affiche": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/461d35d6dd7fcb51e80219ba6e431467.png",
    "lien": "https://www.crunchyroll.com/fr/series/G24H1NWEE/honor-of-kings"
@@ -9340,13 +9386,17 @@
    "genres": [
     "Action",
     "Aventure",
+    "Comédie",
     "Fantasy",
     "Romance",
     "Shōnen"
    ],
-   "ambiances": [],
-   "note": null,
-   "popularite": 0,
+   "ambiances": [
+    "Drôle",
+    "Épique"
+   ],
+   "note": 77,
+   "popularite": 177623,
    "annee": 2000,
    "affiche": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/77f55a9b9725a7406be0be6b8b0d76ad.png",
    "lien": "https://www.crunchyroll.com/fr/series/G6DKW52DR/inuyasha"
@@ -9933,9 +9983,11 @@
     "Fantasy",
     "Surnaturel"
    ],
-   "ambiances": [],
-   "note": null,
-   "popularite": 0,
+   "ambiances": [
+    "Épique"
+   ],
+   "note": 83,
+   "popularite": 455478,
    "annee": 2021,
    "affiche": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/b6cbb3bc02f78eaa5ecc3406e6664e68.png",
    "lien": "https://www.crunchyroll.com/fr/series/GMTE00194450/jujutsu-kaisen-0"
@@ -10005,6 +10057,48 @@
    "annee": 2016,
    "affiche": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/aaf593ce0727e845d4b8352776be934d.png",
    "lien": "https://www.crunchyroll.com/fr/series/GR24GX896/kabaneri-of-the-iron-fortress"
+  },
+  {
+   "titre": "Kabaneri of the Iron Fortress – Espoirs fédérés",
+   "description": "Film récapitulatif des épisodes 1 à 6 de la série.",
+   "type": "film",
+   "genres": [
+    "Action",
+    "Drame",
+    "Fantasy",
+    "Horreur",
+    "Surnaturel",
+    "Thriller"
+   ],
+   "ambiances": [
+    "Sombre"
+   ],
+   "note": 74,
+   "popularite": 15273,
+   "annee": 2016,
+   "affiche": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/5462e7546030bb11bca764e07b559b39.png",
+   "lien": "https://www.crunchyroll.com/fr/series/GMTE00193059/kabaneri-of-the-iron-fortress-light-that-gathers"
+  },
+  {
+   "titre": "Kabaneri of the Iron Fortress – Vie ardente",
+   "description": "Film récapitulatif des épisodes 7 à 12 de la série.",
+   "type": "film",
+   "genres": [
+    "Action",
+    "Drame",
+    "Fantasy",
+    "Horreur",
+    "Surnaturel",
+    "Thriller"
+   ],
+   "ambiances": [
+    "Sombre"
+   ],
+   "note": 74,
+   "popularite": 16800,
+   "annee": 2017,
+   "affiche": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/89330ecb7e374f9b2d43bbf70b854bed.png",
+   "lien": "https://www.crunchyroll.com/fr/series/GMTE00193060/kabaneri-of-the-iron-fortress-life-that-burns"
   },
   {
    "titre": "KADO : The Right Answer",
@@ -10939,8 +11033,8 @@
     "Romance"
    ],
    "ambiances": [],
-   "note": null,
-   "popularite": 0,
+   "note": 64,
+   "popularite": 6457,
    "annee": 2016,
    "affiche": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/7c7ad37931aa82fc05a505d6c986aecf.png",
    "lien": "https://www.crunchyroll.com/fr/series/G649MNM1Y/this-boy-is-a-professional-wizard"
@@ -11305,21 +11399,6 @@
    "lien": "https://www.crunchyroll.com/fr/series/GVDHX8J9G/the-stranger-by-the-shore"
   },
   {
-   "titre": "La légende des Sanada",
-   "description": "Après sa mort, le clan de Shingen Takeda fut annihilé. C'est alors que naquit la légende des Sanada : encerclés par Tokugawa, Hôjô et Uesugi, ils durent faire un choix.",
-   "type": "film",
-   "genres": [
-    "Action",
-    "Drame"
-   ],
-   "ambiances": [],
-   "note": null,
-   "popularite": 0,
-   "annee": 2014,
-   "affiche": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/88a1dfb69453472c7f970bd87560019e.png",
-   "lien": "https://www.crunchyroll.com/fr/series/GMTE00003332/samurai-warriors-legend-of-the-sanada"
-  },
-  {
    "titre": "La Princesse et la Bête",
    "description": "Le roi des bêtes et des démons reçoit régulièrement des sacrifices humains féminins pour les manger afin d'affirmer la domination de son peuple sur la race humaine. Cependant, pour son 99e sacrifice, la jeune fille humaine qu’on lui a amenée, Salifie, l’intrigue. En fait, elle n'a pas peur de lui, ni d'aucune autre bête et accepte même sa mort sans supplier ni pleurer car elle n'a ni maison ni...",
    "type": "serie",
@@ -11490,27 +11569,6 @@
    "lien": "https://www.crunchyroll.com/fr/series/GMTE00352275/the-final-chapter"
   },
   {
-   "titre": "Le portait de Kamen Rider Skull",
-   "description": "Shotaro raconte à Tokime sa rencontre avec son ex-patron et ses débuts comme détective à l’agence Narumi.",
-   "type": "film",
-   "genres": [
-    "Action",
-    "Drame",
-    "Mystère",
-    "Science-fiction",
-    "Surnaturel"
-   ],
-   "ambiances": [
-    "Épique",
-    "Tension"
-   ],
-   "note": 75,
-   "popularite": 3565,
-   "annee": 2024,
-   "affiche": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/7392f55c675fc1b257225a24f67b6515.png",
-   "lien": "https://www.crunchyroll.com/fr/series/GMTE00355226/fuuto-pi-the-portrait-of-kamen-rider-skull"
-  },
-  {
    "titre": "Le puissant dragon végan",
    "description": "La petite Reiko s’aventure dans l’antre d’un dragon pour s’offrir en sacrifice et sauver son village. À son grand désarroi, l’idée de dévorer une fillette ne semble pas séduire la créature.",
    "type": "serie",
@@ -11539,8 +11597,8 @@
     "Surnaturel"
    ],
    "ambiances": [],
-   "note": null,
-   "popularite": 0,
+   "note": 46,
+   "popularite": 323,
    "annee": 2018,
    "affiche": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/157beb4719921b9db752f6a7ea974286.png",
    "lien": "https://www.crunchyroll.com/fr/series/GMTE00317715/the-blood-of-the-koh-family"
@@ -11768,21 +11826,6 @@
    "annee": 2023,
    "affiche": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/9a907cd1f1002f3a4e48e5f5b115d580.png",
    "lien": "https://www.crunchyroll.com/fr/series/GDKHZEJ7K/the-yuzuki-familys-four-sons"
-  },
-  {
-   "titre": "Les sept chanteuses",
-   "description": "À une époque où la guerre des groupes de chanteuses fait rage, Green Leaves Entertainment, une petite société de production située à Sendai, au Japon, est sur le point de faire faillite. Alors que sa dernière cliente la quitte, Tange, patronne de la société, intime l'ordre à Matsuda de trouver des chanteuses pour sauver Green Leaves de la faillite. C'est ainsi qu'il se met en quête de nouveaux...",
-   "type": "film",
-   "genres": [
-    "Drame",
-    "Musique"
-   ],
-   "ambiances": [],
-   "note": null,
-   "popularite": 0,
-   "annee": 2014,
-   "affiche": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/0a5bffeb90cd2a003b2cec43806a2393.png",
-   "lien": "https://www.crunchyroll.com/fr/series/GMTE00306388/wake-up-girls---seven-idols"
   },
   {
    "titre": "Let Me Check The Walkthrough First",
@@ -12385,12 +12428,19 @@
    "type": "serie",
    "genres": [
     "Aventure",
+    "Drame",
     "Fantasy",
+    "Horreur",
+    "Mystère",
+    "Science-fiction",
     "Thriller"
    ],
-   "ambiances": [],
-   "note": null,
-   "popularite": 0,
+   "ambiances": [
+    "Sombre",
+    "Tension"
+   ],
+   "note": 85,
+   "popularite": 161610,
    "annee": 2023,
    "affiche": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/dc21faacccb89df40fff14f7e0e1ff00.jpg",
    "lien": "https://www.crunchyroll.com/fr/series/GQWH0M77N/made-in-abyss"
@@ -13468,11 +13518,15 @@
    "genres": [
     "Action",
     "Drame",
+    "Mecha",
     "Science-fiction"
    ],
-   "ambiances": [],
-   "note": null,
-   "popularite": 0,
+   "ambiances": [
+    "Émouvant",
+    "Épique"
+   ],
+   "note": 77,
+   "popularite": 49885,
    "annee": 2019,
    "affiche": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/ed384280eb6f198d57170b1ccf01c138.png",
    "lien": "https://www.crunchyroll.com/fr/series/G60X0KVGR/mobile-suit-gundam"
@@ -13659,6 +13713,25 @@
    "annee": 1995,
    "affiche": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/d3b5ce6e7147d610e6e676ac5ddb7b35.png",
    "lien": "https://www.crunchyroll.com/fr/series/G63VP3PMY/mobile-suit-gundam-wing"
+  },
+  {
+   "titre": "Mobile Suit Gundam Wing – Endless Waltz",
+   "description": "Une nouvelle menace pèse sur l’espace. La Fondation Barton est bien décidée à renverser le gouvernement de la Nation de la Sphère Terrestre. Les pilotes de Gundam et la nouvelle organisation des Preventers, menée par Lady Une, feront-ils le poids face à un nouvel ennemi… et aux démons de leur passé ?",
+   "type": "film",
+   "genres": [
+    "Action",
+    "Drame",
+    "Mecha",
+    "Science-fiction"
+   ],
+   "ambiances": [
+    "Épique"
+   ],
+   "note": 73,
+   "popularite": 11369,
+   "annee": 1998,
+   "affiche": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/066bbbda33679b4eb2dced0c06b1c4a2.png",
+   "lien": "https://www.crunchyroll.com/fr/series/GMTE00129209/mobile-suit-gundam-wing-endless-waltz"
   },
   {
    "titre": "Mobile Suit Gundam: The Witch from Mercury",
@@ -13922,11 +13995,15 @@
    "type": "serie",
    "genres": [
     "Action",
-    "Fantasy"
+    "Comédie",
+    "Fantasy",
+    "Science-fiction"
    ],
-   "ambiances": [],
-   "note": null,
-   "popularite": 0,
+   "ambiances": [
+    "Drôle"
+   ],
+   "note": 59,
+   "popularite": 6699,
    "annee": 2016,
    "affiche": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/5eeff46bd0549c9fa0288c9255456122.jpg",
    "lien": "https://www.crunchyroll.com/fr/series/GT00170402/msonic"
@@ -14257,6 +14334,26 @@
    "annee": 2016,
    "affiche": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/acae9f5a7c079cd575a64aab3f6343b6.png",
    "lien": "https://www.crunchyroll.com/fr/series/G6NQ5DWZ6/my-hero-academia"
+  },
+  {
+   "titre": "My Hero Academia – World Heroes' Mission",
+   "description": "L'organisation secrète de \"Humarise\", qui souhaite restaurer la pureté de l'humanité en supprimant les porteurs d'Alters, a secrètement placé en différents points du globe des bombes d'un nouveau genre.",
+   "type": "film",
+   "genres": [
+    "Action",
+    "Aventure",
+    "Fantasy",
+    "Science-fiction"
+   ],
+   "ambiances": [
+    "Épique",
+    "Tension"
+   ],
+   "note": 76,
+   "popularite": 106550,
+   "annee": 2021,
+   "affiche": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/9710ae3ad7feebd11c27a633f5f28e69.png",
+   "lien": "https://www.crunchyroll.com/fr/series/GMTE00117460/my-hero-academia-world-heroes-mission"
   },
   {
    "titre": "My Hero Academia: Heroes Rising",
@@ -14653,22 +14750,6 @@
    "lien": "https://www.crunchyroll.com/fr/series/G1XHJV03M/mysterious-disappearances"
   },
   {
-   "titre": "Mélodie enchanteresse de l'Ouest",
-   "description": "Wū Yáo vit dans des montagnes reculées, seul avec sa mère qui lui prodigue une éducation stricte pour perfectionner son chant. À la mort de celle-ci, il trouve refuge dans une auberge qui lui offre le gîte et le couvert en échange de ses chansons. Il ne réalise pas que sa vie vient de basculer dans une aventure qui le mènera jusqu'au palais impérial et bien plus loin encore…",
-   "type": "film",
-   "genres": [
-    "Action",
-    "Aventure",
-    "Fantasy"
-   ],
-   "ambiances": [],
-   "note": null,
-   "popularite": 0,
-   "annee": 2019,
-   "affiche": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/38a7acf08c5f2d3ad072ae097a7816b9.png",
-   "lien": "https://www.crunchyroll.com/fr/series/GMTE00192556/thunderbolt-fantasy--bewitching-melody-of-the-west-"
-  },
-  {
    "titre": "Nameko-ke no Ichizoku",
    "description": "Bienvenue chez Nameko ! Dans cette drôle de famille, tout le monde ressemble à un champignon. Chaque jour, on rit, on se dispute, mais surtout, on se retrouve tous ensemble autour d’un bon repas... de champignons !",
    "type": "serie",
@@ -14853,12 +14934,13 @@
    "type": "serie",
    "genres": [
     "Drame",
+    "Ecchi",
     "Romance",
     "Shōjo"
    ],
    "ambiances": [],
-   "note": null,
-   "popularite": 0,
+   "note": 48,
+   "popularite": 46555,
    "annee": 2017,
    "affiche": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/5a3e27cac795b92490e00838eab32225.png",
    "lien": "https://www.crunchyroll.com/fr/series/G609E9EW6/netsuzou-trap--ntr-"
@@ -15343,11 +15425,17 @@
    "description": "Tous les protagonistes racontent leur version de l'histoire et donnent des précisions sur les zones d'ombre.",
    "type": "film",
    "genres": [
-    "Drame"
+    "Drame",
+    "Mystère",
+    "Psychologique",
+    "Thriller"
    ],
-   "ambiances": [],
-   "note": null,
-   "popularite": 0,
+   "ambiances": [
+    "Sombre",
+    "Tension"
+   ],
+   "note": 65,
+   "popularite": 20046,
    "annee": 2022,
    "affiche": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/775309d1bb7cd27f8d65eecee856c90d.png",
    "lien": "https://www.crunchyroll.com/fr/series/GMTE00253476/oddtaxi-in-the-woods"
@@ -15797,11 +15885,19 @@
    "description": "Les six garçons de la famille Matsuno ont la vingtaine, mais ils vivent toujours chez leurs parents et ne font pas grand-chose de leurs journées. En allant à une réunion d'anciens élèves du lycée, ils comprennent que tous leurs camarades sont devenus des adultes responsables avec un vrai travail. Incapables de cacher leur vie pathétique, ils rentrent chez eux déprimés et finissent par noyer...",
    "type": "film",
    "genres": [
-    "Comédie"
+    "Comédie",
+    "Drame",
+    "Fantasy",
+    "Mystère",
+    "Surnaturel",
+    "Tranche de vie"
    ],
-   "ambiances": [],
-   "note": null,
-   "popularite": 0,
+   "ambiances": [
+    "Détente",
+    "Drôle"
+   ],
+   "note": 76,
+   "popularite": 4906,
    "annee": 2019,
    "affiche": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/69e2d14df9bb43bdf99f0b9d222fc42b.png",
    "lien": "https://www.crunchyroll.com/fr/series/GMTE00194451/mr-osomatsu-the-movie"
@@ -16152,14 +16248,15 @@
    "description": "Après son arrestation, Joker se souvient de la création de la bande des Voleurs Fantômes, confrontés à un professeur de sport qui profite de son statut pour se comporter de manière intolérable avec ses élèves.",
    "type": "serie",
    "genres": [
+    "Action",
     "Fantasy",
     "Surnaturel",
     "Thriller",
     "Tranche de vie"
    ],
    "ambiances": [],
-   "note": null,
-   "popularite": 0,
+   "note": 68,
+   "popularite": 7918,
    "annee": 2019,
    "affiche": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/754138dcca9ff5de2e23bb2f16c5844c.png",
    "lien": "https://www.crunchyroll.com/fr/series/GVDHX8QQ5/persona5"
@@ -16239,10 +16336,17 @@
    "titre": "Piano Forest",
    "description": "Shûhei Amamiya est un garçon de bonne famille dont le rêve est de devenir un grand pianiste, comme son père. Un jour, il déménage de Tokyo pour aller vivre quelque temps chez sa grand-mère malade.",
    "type": "film",
-   "genres": [],
-   "ambiances": [],
-   "note": null,
-   "popularite": 0,
+   "genres": [
+    "Aventure",
+    "Comédie",
+    "Drame",
+    "Musique"
+   ],
+   "ambiances": [
+    "Drôle"
+   ],
+   "note": 73,
+   "popularite": 15830,
    "annee": 2007,
    "affiche": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/81165dbc7a1809b51eabb51a0a7c9480.png",
    "lien": "https://www.crunchyroll.com/fr/series/G3KHEVD2W/the-piano-forest"
@@ -16537,20 +16641,6 @@
    "annee": 2023,
    "affiche": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/9037a0130193534f4b1a52d7e57b7c78.png",
    "lien": "https://www.crunchyroll.com/fr/series/GXJHM3G84/power-of-hope-precure-full-bloom"
-  },
-  {
-   "titre": "Precious friends",
-   "description": "Hana invite ses amies chez sa grand-mère qui habite à la montagne. Miyako est réticente à l'idée de les accompagner, mais elle se laisse finalement convaincre. Les filles sont enthousiastes à l'idée de faire ce premier voyage entre amies, elles qui n'ont encore jamais fait de voyages scolaire.",
-   "type": "film",
-   "genres": [
-    "Comédie"
-   ],
-   "ambiances": [],
-   "note": null,
-   "popularite": 0,
-   "annee": 2022,
-   "affiche": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/aee3c6e793d5a73e126c9aa2e0431394.png",
-   "lien": "https://www.crunchyroll.com/fr/series/GMTE00307374/wataten-an-angel-flew-down-to-me--precious-friends-"
   },
   {
    "titre": "Precure",
@@ -17339,6 +17429,24 @@
    "lien": "https://www.crunchyroll.com/fr/series/GRJQ582WY/red-garden"
   },
   {
+   "titre": "Red Garden – Dead Girls",
+   "description": "Plusieurs siècles après leur victoire et l'amnésie qui s'en est suivie, Kate et ses amies arrêtent des criminels recherchés et sont connues sous le nom de Dead Girls. Elles n'ont aucun souvenir de leur vie avant leur réveil dans le Red Garden lorsqu'elles avaient 17 ans. De mystérieux nouveaux élèves de leur école viennent bouleverser leur quotidien et raviver leurs interrogations.",
+   "type": "film",
+   "genres": [
+    "Drame",
+    "Mecha",
+    "Mystère",
+    "Surnaturel",
+    "Thriller"
+   ],
+   "ambiances": [],
+   "note": 58,
+   "popularite": 1878,
+   "annee": 2007,
+   "affiche": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/6eeaadc4bf7536cfec57d017da0658c8.png",
+   "lien": "https://www.crunchyroll.com/fr/series/GMTE00003309/red-garden-ova-dead-girls"
+  },
+  {
    "titre": "Red River",
    "description": "After a mysterious hand drags her beneath a puddle, modern Japanese teenager Yuri awakens in the Hittite Empire of the 14th century BCE. Thrust into a deadly struggle for the throne, she joins Prince Kail to battle assassins, outwit royal conspiracies, and survive a world at war. As her exploits earn her renown as the goddess Ishtar, Yuri must choose between her old life and an uncertain future.",
    "type": "serie",
@@ -17416,25 +17524,6 @@
    "annee": 2021,
    "affiche": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/8b71617fe61504162dd9da9d07533663.png",
    "lien": "https://www.crunchyroll.com/fr/series/GKEH2GZX9/remake-our-life"
-  },
-  {
-   "titre": "Reminiscence Arc",
-   "description": "À l'occasion d'un départ à Okinawa, Miyuki se remémore les événements qui l'ont conduite à aimer son grand frère d'un amour pur et sincère, alors qu'elle ne l'appréciait pas plus que ça il y a quelques années.",
-   "type": "film",
-   "genres": [
-    "Action",
-    "Romance",
-    "Science-fiction",
-    "Surnaturel"
-   ],
-   "ambiances": [
-    "Épique"
-   ],
-   "note": 75,
-   "popularite": 35776,
-   "annee": 2022,
-   "affiche": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/22e8349f49a91ebe0deaba9495653509.jpg",
-   "lien": "https://www.crunchyroll.com/fr/series/GMTE00199297/the-irregular-at-magic-high-school-reminiscence-arc"
   },
   {
    "titre": "Renegade Immortal",
@@ -17593,9 +17682,11 @@
     "Surnaturel",
     "Tranche de vie"
    ],
-   "ambiances": [],
-   "note": null,
-   "popularite": 0,
+   "ambiances": [
+    "Drôle"
+   ],
+   "note": 65,
+   "popularite": 18660,
    "annee": 2015,
    "affiche": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/7c35ba5d8de703a64618f44ffb1a62ab.jpg",
    "lien": "https://www.crunchyroll.com/fr/series/G6E5K11GY/rin-ne"
@@ -17952,12 +18043,18 @@
    "genres": [
     "Drame",
     "Fantasy",
+    "Mystère",
+    "Romance",
     "Science-fiction",
-    "Shōnen"
+    "Shōnen",
+    "Surnaturel"
    ],
-   "ambiances": [],
-   "note": null,
-   "popularite": 0,
+   "ambiances": [
+    "Épique",
+    "Tension"
+   ],
+   "note": 68,
+   "popularite": 39618,
    "annee": 2017,
    "affiche": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/9dc82fe30c18c5a95546347d726dbfa4.png",
    "lien": "https://www.crunchyroll.com/fr/series/G5PHNM8J3/sagrada-reset"
@@ -18548,6 +18645,21 @@
    "annee": 2015,
    "affiche": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/88a1dfb69453472c7f970bd87560019e.png",
    "lien": "https://www.crunchyroll.com/fr/series/G63V729XY/samurai-warriors"
+  },
+  {
+   "titre": "Sengoku Musô – La légende des Sanada",
+   "description": "Après sa mort, le clan de Shingen Takeda fut annihilé. C'est alors que naquit la légende des Sanada : encerclés par Tokugawa, Hôjô et Uesugi, ils durent faire un choix.",
+   "type": "film",
+   "genres": [
+    "Action",
+    "Drame"
+   ],
+   "ambiances": [],
+   "note": 60,
+   "popularite": 1426,
+   "annee": 2014,
+   "affiche": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/88a1dfb69453472c7f970bd87560019e.png",
+   "lien": "https://www.crunchyroll.com/fr/series/GMTE00003332/samurai-warriors-legend-of-the-sanada"
   },
   {
    "titre": "Sengoku Night Blood",
@@ -19901,6 +20013,27 @@
    "lien": "https://www.crunchyroll.com/fr/series/G4PH0WEGW/stand-my-heroes-piece-of-truth"
   },
   {
+   "titre": "Stand My Heroes: Warmth of Memories",
+   "description": "Izumi protects a brilliant but eccentric professor while navigating complex relationships with his students.",
+   "type": "film",
+   "genres": [
+    "Action",
+    "Drame",
+    "Mystère",
+    "Psychologique",
+    "Romance"
+   ],
+   "ambiances": [
+    "Sombre",
+    "Tension"
+   ],
+   "note": 55,
+   "popularite": 1073,
+   "annee": 2023,
+   "affiche": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/a6abb9d03119641cbd6f9ebba290341e.jpg",
+   "lien": "https://www.crunchyroll.com/fr/series/GMTE00325906/stand-my-heroes-warmth-of-memories"
+  },
+  {
    "titre": "Star Detective Precure!",
    "description": "On her 14th birthday, Anna Akechi meets a magical fairy and suddenly time-slips from 2027 to 1999! There, she befriends Mikuru, a spirited girl who dreams of becoming a detective. When mysterious thefts stir rumors of the Phantom Thieves, the two transform into Detective Precure, using courage, deduction, and friendship to solve cases and uncover the secret of Anna’s journey through time.",
    "type": "serie",
@@ -20294,13 +20427,17 @@
    "description": "Bienvenue dans le jeu en ligne Sword Art Online. Kirito adore les MMORPG et fait partie des 10.000 privilégiés ayant réussi à se procurer ce jeu qui fonctionne avec un système de réalité virtuelle directe. Ainsi, le joueur met un casque et entre dans le jeu, maniant son avatar avec sa pensée. Kirito avait déjà testé la version Bêta et se débrouille mieux que d’autres. Sword Art fait la part...",
    "type": "serie",
    "genres": [
+    "Action",
     "Aventure",
     "Fantasy",
+    "Romance",
     "Science-fiction"
    ],
-   "ambiances": [],
-   "note": null,
-   "popularite": 0,
+   "ambiances": [
+    "Épique"
+   ],
+   "note": 70,
+   "popularite": 741009,
    "annee": 2021,
    "affiche": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/f9bbfc10ce1a1f28b2ef22aaf6c38471.png",
    "lien": "https://www.crunchyroll.com/fr/series/GT00194374/sword-art-online"
@@ -21216,11 +21353,14 @@
    "type": "serie",
    "genres": [
     "Action",
+    "Mecha",
     "Science-fiction"
    ],
-   "ambiances": [],
-   "note": null,
-   "popularite": 0,
+   "ambiances": [
+    "Tension"
+   ],
+   "note": 65,
+   "popularite": 1397,
    "annee": 2021,
    "affiche": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/e9bd53d4e6f8a861cecd96c22c5717d5.png",
    "lien": "https://www.crunchyroll.com/fr/series/G1XHJV2PZ/the-defective"
@@ -22156,6 +22296,25 @@
    "lien": "https://www.crunchyroll.com/fr/series/GRMGDGZVR/the-irregular-at-magic-high-school"
   },
   {
+   "titre": "The Irregular at Magic High School – Reminiscence Arc",
+   "description": "À l'occasion d'un départ à Okinawa, Miyuki se remémore les événements qui l'ont conduite à aimer son grand frère d'un amour pur et sincère, alors qu'elle ne l'appréciait pas plus que ça il y a quelques années.",
+   "type": "film",
+   "genres": [
+    "Action",
+    "Romance",
+    "Science-fiction",
+    "Surnaturel"
+   ],
+   "ambiances": [
+    "Épique"
+   ],
+   "note": 75,
+   "popularite": 35776,
+   "annee": 2022,
+   "affiche": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/22e8349f49a91ebe0deaba9495653509.jpg",
+   "lien": "https://www.crunchyroll.com/fr/series/GMTE00199297/the-irregular-at-magic-high-school-reminiscence-arc"
+  },
+  {
    "titre": "The Island of Giant Insects",
    "description": "Des élèves du lycée Hosho étaient à bord d'un avion lorsqu'il celui-ci s'est écrasé dans des circonstances mystérieuses. Mutsumi Oribe a ainsi échoué sur une île avec quelques camarades de classe, mais ils découvrent avec horreur que l'île est habitée par des insectes géants. Grâce aux connaissances de Mutsumi sur le monde sauvage, les survivants s'organisent pour tenir jusqu'à l'arrivée des...",
    "type": "serie",
@@ -22315,11 +22474,17 @@
    "description": "The Leveling of Solo Leveling nous emmène en Corée afin de remonter aux origines de l’œuvre d’abord née sous la forme d’un web novel, puis adaptée en une bande dessinée (webtoon) qui a rencontré un énorme succès à travers le monde. Puis, c’est au Japon que l’on rencontre ceux qui ont permis son adaptation en série d’animation.",
    "type": "serie",
    "genres": [
+    "Action",
+    "Aventure",
+    "Fantasy",
     "Tranche de vie"
    ],
-   "ambiances": [],
-   "note": null,
-   "popularite": 0,
+   "ambiances": [
+    "Épique",
+    "Tension"
+   ],
+   "note": 80,
+   "popularite": 472049,
    "annee": 2024,
    "affiche": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/7f0aeab8a58f2586b676e84103afb00f.png",
    "lien": "https://www.crunchyroll.com/fr/series/GKEH2G079/the-leveling-of-solo-leveling"
@@ -22786,11 +22951,16 @@
    "type": "film",
    "genres": [
     "Comédie",
-    "Romance"
+    "Drame",
+    "Romance",
+    "Tranche de vie"
    ],
-   "ambiances": [],
-   "note": null,
-   "popularite": 0,
+   "ambiances": [
+    "Détente",
+    "Drôle"
+   ],
+   "note": 78,
+   "popularite": 122304,
    "annee": 2022,
    "affiche": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/8a594bea72a9c090b49141dddb96b317.png",
    "lien": "https://www.crunchyroll.com/fr/series/GMTE00258377/the-quintessential-quintuplets-movie"
@@ -23104,6 +23274,26 @@
    "annee": 2024,
    "affiche": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/1f482893a31e10ad8684addfee417446.png",
    "lien": "https://www.crunchyroll.com/fr/series/G9VHN9QKN/the-strongest-tanks-labyrinth-raids"
+  },
+  {
+   "titre": "The Testament of Sister New Devil DEPARTURES",
+   "description": "Les conflits démoniaques achevés, Basara et ses amies profitent paisiblement de leur vie, jusqu'au beau jour où les doyens du village des héros leur envoient une missive qui va bouleverser leur quotidien…",
+   "type": "film",
+   "genres": [
+    "Action",
+    "Ecchi",
+    "Fantasy",
+    "Romance",
+    "Surnaturel"
+   ],
+   "ambiances": [
+    "Épique"
+   ],
+   "note": 66,
+   "popularite": 30353,
+   "annee": 2018,
+   "affiche": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/8d534d4e6b5abfb97138b3fb29c2a238.png",
+   "lien": "https://www.crunchyroll.com/fr/series/GMTE00251166/the-testament-of-sister-new-devil-departures"
   },
   {
    "titre": "The Too-Perfect Saint: Tossed Aside by My Fiancé and Sold to Another Kingdom",
@@ -23535,13 +23725,41 @@
    "lien": "https://www.crunchyroll.com/fr/series/GY75KE906/thunderbolt-fantasy"
   },
   {
+   "titre": "Thunderbolt Fantasy – Mélodie enchanteresse de l'Ouest",
+   "description": "Wū Yáo vit dans des montagnes reculées, seul avec sa mère qui lui prodigue une éducation stricte pour perfectionner son chant. À la mort de celle-ci, il trouve refuge dans une auberge qui lui offre le gîte et le couvert en échange de ses chansons. Il ne réalise pas que sa vie vient de basculer dans une aventure qui le mènera jusqu'au palais impérial et bien plus loin encore…",
+   "type": "film",
+   "genres": [
+    "Action",
+    "Aventure",
+    "Drame",
+    "Fantasy",
+    "Musique"
+   ],
+   "ambiances": [
+    "Épique"
+   ],
+   "note": 80,
+   "popularite": 1792,
+   "annee": 2019,
+   "affiche": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/38a7acf08c5f2d3ad072ae097a7816b9.png",
+   "lien": "https://www.crunchyroll.com/fr/series/GMTE00192556/thunderbolt-fantasy--bewitching-melody-of-the-west-"
+  },
+  {
    "titre": "TIGER & BUNNY",
    "description": "Hero TV a fait sa notoriété en filmant les exploits des NEXTs. Aujourd’hui, ce programme de téléréalité est une institution à Stern Bild. Un système de classement est organisé, et les participants gagnent des points en fonction de leurs exploits. À chaque fin de saison se voit désigner un champion qui remet alors son titre en jeu pour l’année suivante.",
    "type": "serie",
-   "genres": [],
-   "ambiances": [],
-   "note": null,
-   "popularite": 0,
+   "genres": [
+    "Action",
+    "Comédie",
+    "Mecha",
+    "Mystère"
+   ],
+   "ambiances": [
+    "Drôle",
+    "Épique"
+   ],
+   "note": 76,
+   "popularite": 51589,
    "annee": 2011,
    "affiche": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/9d009b8aeabaca32c6617e83a6a8c83b.png",
    "lien": "https://www.crunchyroll.com/fr/series/GNVHKN9JE/tiger--bunny"
@@ -23760,9 +23978,12 @@
     "Aventure",
     "Drame"
    ],
-   "ambiances": [],
-   "note": null,
-   "popularite": 0,
+   "ambiances": [
+    "Émouvant",
+    "Tension"
+   ],
+   "note": 77,
+   "popularite": 72027,
    "annee": 2009,
    "affiche": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/52ee26f5d48befeb5e3758cab2a64852.png",
    "lien": "https://www.crunchyroll.com/fr/series/GXJHM3KDK/tokyo-magnitude-80"
@@ -24187,11 +24408,15 @@
    "genres": [
     "Action",
     "Comédie",
-    "Fantasy"
+    "Ecchi",
+    "Fantasy",
+    "Romance"
    ],
-   "ambiances": [],
-   "note": null,
-   "popularite": 0,
+   "ambiances": [
+    "Drôle"
+   ],
+   "note": 71,
+   "popularite": 38898,
    "annee": 2019,
    "affiche": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/65fe0f60f66d621cf1c201b7e761844d.png",
    "lien": "https://www.crunchyroll.com/fr/series/GMTE00309891/trinity-seven-heavens-library--crimson-lord"
@@ -24721,11 +24946,14 @@
    "genres": [
     "Action",
     "Drame",
-    "Fantasy"
+    "Fantasy",
+    "Science-fiction"
    ],
-   "ambiances": [],
-   "note": null,
-   "popularite": 0,
+   "ambiances": [
+    "Épique"
+   ],
+   "note": 73,
+   "popularite": 12900,
    "annee": 2022,
    "affiche": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/cc8950ee8ab86dbc8ae53da4c12bbcb7.png",
    "lien": "https://www.crunchyroll.com/fr/series/GMEHMEW4M/utawarerumono"
@@ -24871,22 +25099,6 @@
    "annee": 2026,
    "affiche": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/d3bb185437b424a832736369e837e77b.png",
    "lien": "https://www.crunchyroll.com/fr/series/GT00378126/victoria-of-many-faces"
-  },
-  {
-   "titre": "Vie ardente",
-   "description": "Film récapitulatif des épisodes 7 à 12 de la série.",
-   "type": "film",
-   "genres": [
-    "Action",
-    "Drame",
-    "Thriller"
-   ],
-   "ambiances": [],
-   "note": null,
-   "popularite": 0,
-   "annee": 2017,
-   "affiche": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/89330ecb7e374f9b2d43bbf70b854bed.png",
-   "lien": "https://www.crunchyroll.com/fr/series/GMTE00193060/kabaneri-of-the-iron-fortress-life-that-burns"
   },
   {
    "titre": "Villageois LVL 999",
@@ -25110,6 +25322,21 @@
    "lien": "https://www.crunchyroll.com/fr/series/GT00194418/wake-up-girls-zoo"
   },
   {
+   "titre": "Wake Up, Girls! – Les sept chanteuses",
+   "description": "À une époque où la guerre des groupes de chanteuses fait rage, Green Leaves Entertainment, une petite société de production située à Sendai, au Japon, est sur le point de faire faillite. Alors que sa dernière cliente la quitte, Tange, patronne de la société, intime l'ordre à Matsuda de trouver des chanteuses pour sauver Green Leaves de la faillite. C'est ainsi qu'il se met en quête de nouveaux...",
+   "type": "film",
+   "genres": [
+    "Drame",
+    "Musique"
+   ],
+   "ambiances": [],
+   "note": null,
+   "popularite": 0,
+   "annee": 2014,
+   "affiche": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/0a5bffeb90cd2a003b2cec43806a2393.png",
+   "lien": "https://www.crunchyroll.com/fr/series/GMTE00306388/wake-up-girls---seven-idols"
+  },
+  {
    "titre": "Walkure Romanze",
    "description": "Des chevaux galopant gracieusement…\r\nDes chevaliers repoussant leurs propres limites…\r\nDes combats héroïques glorifiant la splendeur des joutes équestres. \r\nL'un des nombreux admirateurs de ce noble sport, Takahiro Mizuno, \r\ntravaille en tant qu'écuyer tout en ayant une vie plutôt pénible au lycée Winford. \r\nVoici l'histoire de Takahiro et des femmes chevaliers dans leurs nobles et passionnants combats.",
    "type": "serie",
@@ -25164,21 +25391,6 @@
    "annee": 2022,
    "affiche": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/20f19f5db877fc885779c12236dccff7.png",
    "lien": "https://www.crunchyroll.com/fr/series/GNVHKNG35/warlords-of-sigrdrifa"
-  },
-  {
-   "titre": "Warmth of Memories",
-   "description": "Izumi protects a brilliant but eccentric professor while navigating complex relationships with his students.",
-   "type": "film",
-   "genres": [
-    "Drame",
-    "Romance"
-   ],
-   "ambiances": [],
-   "note": null,
-   "popularite": 0,
-   "annee": 2023,
-   "affiche": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/a6abb9d03119641cbd6f9ebba290341e.jpg",
-   "lien": "https://www.crunchyroll.com/fr/series/GMTE00325906/stand-my-heroes-warmth-of-memories"
   },
   {
    "titre": "Wash It All Away",
@@ -25240,15 +25452,36 @@
    "lien": "https://www.crunchyroll.com/fr/series/GR2420096/wataten-an-angel-flew-down-to-me"
   },
   {
+   "titre": "WATATEN!: an Angel Flew Down to Me – Precious friends",
+   "description": "Hana invite ses amies chez sa grand-mère qui habite à la montagne. Miyako est réticente à l'idée de les accompagner, mais elle se laisse finalement convaincre. Les filles sont enthousiastes à l'idée de faire ce premier voyage entre amies, elles qui n'ont encore jamais fait de voyages scolaire.",
+   "type": "film",
+   "genres": [
+    "Comédie",
+    "Tranche de vie"
+   ],
+   "ambiances": [
+    "Détente",
+    "Drôle"
+   ],
+   "note": 74,
+   "popularite": 11206,
+   "annee": 2022,
+   "affiche": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/aee3c6e793d5a73e126c9aa2e0431394.png",
+   "lien": "https://www.crunchyroll.com/fr/series/GMTE00307374/wataten-an-angel-flew-down-to-me--precious-friends-"
+  },
+  {
    "titre": "WAVE!! -Let's go surfing!!-",
    "description": "Surfer sur les vagues, c'est la liberté absolue ! Masaki est né et a grandi sur la côte d'Ôarai dans la préfecture d'Ibaraki, où de grosses vagues frappent toute l'année le littoral. Un jour, il fait la connaissance de Shô, un étudiant qui l'initie au sport ultime, celui où l'on affronte le monde avec une simple planche sous les pieds : le surf.",
    "type": "serie",
    "genres": [
-    "Sport"
+    "Sport",
+    "Tranche de vie"
    ],
-   "ambiances": [],
-   "note": null,
-   "popularite": 0,
+   "ambiances": [
+    "Détente"
+   ],
+   "note": 57,
+   "popularite": 11565,
    "annee": 2021,
    "affiche": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/ed2aea78bfdb9675902b2d02f4b5fa8c.png",
    "lien": "https://www.crunchyroll.com/fr/series/GDKHZE1PX/wave--lets-go-surfing-"
@@ -25716,26 +25949,6 @@
    "annee": 2014,
    "affiche": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/0fd3c57cf26a5f507f6d2541bca240ee.png",
    "lien": "https://www.crunchyroll.com/fr/series/G6DQD29GR/world-fool-news"
-  },
-  {
-   "titre": "World Heroes' Mission",
-   "description": "L'organisation secrète de \"Humarise\", qui souhaite restaurer la pureté de l'humanité en supprimant les porteurs d'Alters, a secrètement placé en différents points du globe des bombes d'un nouveau genre.",
-   "type": "film",
-   "genres": [
-    "Action",
-    "Aventure",
-    "Fantasy",
-    "Science-fiction"
-   ],
-   "ambiances": [
-    "Épique",
-    "Tension"
-   ],
-   "note": 76,
-   "popularite": 106550,
-   "annee": 2021,
-   "affiche": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/9710ae3ad7feebd11c27a633f5f28e69.png",
-   "lien": "https://www.crunchyroll.com/fr/series/GMTE00117460/my-hero-academia-world-heroes-mission"
   },
   {
    "titre": "World Trigger",
