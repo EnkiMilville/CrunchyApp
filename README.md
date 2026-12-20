@@ -6,7 +6,7 @@ selon des critères tous facultatifs : ambiance, genres, film ou série, note mi
 - **Page** : `site/` (HTML + JS, installable sur téléphone, fonctionne hors ligne).
 - **Catalogue** : `site/catalogue.json`, construit par les scripts de `outils/` à partir de
   Crunchyroll (liste, résumés) et d'[AniList](https://anilist.co) (genres, ambiance, note).
-  Mis à jour chaque semaine par GitHub Actions.
+  Mis à jour depuis le PC (voir plus bas) ; GitHub Actions publie la page à chaque push.
 
 Projet personnel, sans lien avec Crunchyroll.
 
@@ -18,15 +18,14 @@ cd C:\Users\EnkiM\Desktop\CrunchyApp
 ```
 puis ouvrir http://127.0.0.1:8765.
 
-## Mettre à jour le catalogue à la main
+## Mettre à jour le catalogue
+
+Depuis le PC (en France : depuis les serveurs de GitHub, Crunchyroll donne le catalogue américain).
+Environ 10 minutes ; le script commite et pousse le nouveau catalogue, et la page se republie.
 
 ```powershell
 cd C:\Users\EnkiM\Desktop\CrunchyApp
-$env:PYTHONIOENCODING = "utf-8"
-.venv\Scripts\python outils\recuperer_crunchyroll.py
-.venv\Scripts\python outils\recuperer_anilist.py
-.venv\Scripts\python outils\completer_anilist.py
-.venv\Scripts\python outils\construire_catalogue.py
+powershell -ExecutionPolicy Bypass -File outils\mettre_a_jour.ps1
 ```
 
 Détails et décisions : `docs/CADRAGE.md`.

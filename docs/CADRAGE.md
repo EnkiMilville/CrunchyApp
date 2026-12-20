@@ -77,7 +77,11 @@ l'ambiance et la note**, en rapprochant les titres.
 ## Version téléphone (PWA)
 - `site/manifest.json` + `site/icones/` (dé + bouton lecture, générées par capture Chrome d'un SVG)
   + `site/sw.js` : réseau d'abord, cache si hors ligne (page et catalogue). Affiches non mises en cache.
-- `.github/workflows/catalogue-et-site.yml` : chaque lundi 4 h UTC, à chaque push sur main et à la main
-  (Actions → Run workflow) ; reconstruit le catalogue (~10 min) puis publie `site/` sur GitHub Pages.
-  Si la récupération échoue (anti-robots…), publie le catalogue du dépôt avec un avertissement.
-- Attention : GitHub suspend les tâches planifiées d'un dépôt public sans activité depuis 60 jours.
+- **Depuis GitHub (IP américaine), Crunchyroll renvoie le catalogue US** (2128 titres, 1312 avec sous-titres FR,
+  dont des animes non disponibles en France) ; forcer le pays = contourner le géoblocage, exclu.
+  → **Option A retenue** : le catalogue se met à jour depuis le PC avec `outils/mettre_a_jour.ps1`
+  (4 scripts, puis commit + push de site/catalogue.json si changé). `.github/workflows/publier-site.yml`
+  ne fait que publier `site/` sur GitHub Pages à chaque push (ou à la main).
+- Plus tard si besoin (option B) : le PC comme machine d'exécution GitHub (« self-hosted runner »), pour
+  lancer la mise à jour depuis le téléphone, PC allumé.
+- Page : https://enkimilville.github.io/CrunchyApp/ — dépôt : https://github.com/EnkiMilville/CrunchyApp
