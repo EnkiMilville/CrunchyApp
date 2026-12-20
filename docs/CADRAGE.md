@@ -73,3 +73,11 @@ l'ambiance et la note**, en rapprochant les titres.
   correspondances sûres → `donnees/brut/anilist_complement.json`. 31 animes du catalogue restent sans AniList.
 - **Ordre de mise à jour** : recuperer_crunchyroll → recuperer_anilist → completer_anilist → construire_catalogue
   (puis, pour juger : comparer_sources, apercu_ambiances).
+
+## Version téléphone (PWA)
+- `site/manifest.json` + `site/icones/` (dé + bouton lecture, générées par capture Chrome d'un SVG)
+  + `site/sw.js` : réseau d'abord, cache si hors ligne (page et catalogue). Affiches non mises en cache.
+- `.github/workflows/catalogue-et-site.yml` : chaque lundi 4 h UTC, à chaque push sur main et à la main
+  (Actions → Run workflow) ; reconstruit le catalogue (~10 min) puis publie `site/` sur GitHub Pages.
+  Si la récupération échoue (anti-robots…), publie le catalogue du dépôt avec un avertissement.
+- Attention : GitHub suspend les tâches planifiées d'un dépôt public sans activité depuis 60 jours.

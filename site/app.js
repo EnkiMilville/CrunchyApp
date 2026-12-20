@@ -214,3 +214,6 @@ async function demarrer() {
 }
 
 demarrer();
+
+// Installation sur l'écran d'accueil et fonctionnement hors ligne (voir sw.js).
+if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js");
